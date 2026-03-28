@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: raw
+    database: fpl_db
+    schema: raw
+    tables:
+      - name: raw_bootstrap
+      - name: raw_fixtures

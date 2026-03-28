@@ -1,0 +1,14 @@
+# Terraform
+terraform.tfvars
+*.tfstate
+*.tfstate.backup
+.terraform/
+*.pem
+
+# Environment variables
+.env
+
+
+# Streamlit secrets
+streamlit/.streamlit/secrets.toml
+logs/
